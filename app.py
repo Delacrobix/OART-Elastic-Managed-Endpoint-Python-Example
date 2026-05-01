@@ -1,18 +1,3 @@
-"""
-Elastic Managed OTLP Endpoint - Python Example
-================================================
-A Flask API over the Kibana sample eCommerce dataset, instrumented
-with OpenTelemetry. Traces, metrics, and logs are sent directly to
-Elastic via the managed OTLP endpoint. No collector required.
-
-Usage:
-    1. In Kibana, add "Sample eCommerce orders" from the home page
-    2. Copy .env.example to .env and fill in your credentials
-    3. pip install -r requirements.txt
-    4. python app.py
-    5. curl http://localhost:5001/orders
-"""
-
 import atexit
 import logging
 import os
